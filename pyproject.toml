@@ -1,0 +1,7 @@
+[project]
+name = "chordstream"
+version = "0.0.1"
+description = "An unofficial api for getting song chords"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
